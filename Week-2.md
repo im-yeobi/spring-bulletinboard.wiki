@@ -1,1 +1,6 @@
-Spring Bulletinboard Project
+## 2주차 목표
+1. 기능 개발
+   - 전체 조회/단건 조회 
+      - +a 전체 조회 페이징 처리
+   - 등록
+2. 개발한 기능과 주요 코드 Github wiki에 정리하기
