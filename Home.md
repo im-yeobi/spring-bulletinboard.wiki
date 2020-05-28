@@ -8,3 +8,7 @@
 ### 관련 문서
 - [프로젝트 개요](https://github.com/im-yeobi/spring-bulletinboard/blob/master/README.md)
 - [프로젝트 요구사항 정의](https://github.com/im-yeobi/spring-bulletinboard/blob/master/docs/requirement.md)
+
+### 예상 일정
+- 5.22 => OT 진행
+- 6.26 => 스터디 종료
