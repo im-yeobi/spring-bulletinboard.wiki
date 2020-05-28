@@ -4,3 +4,16 @@
 3. 요구사항 분석 후 ERD 설계하기
 
 2, 3번은 자료 만들어서 금요일에 다른 스터디원에게 설명하기
+
+### ERD 초안
+<div align="center">
+<img src="https://user-images.githubusercontent.com/47711143/83174916-0e748c80-a156-11ea-969d-dbf72bd4259c.jpeg" width="500px" />
+<br />
+<span>< ERD 설계 초안 ></span>
+</div>
+
+#### 스터디 모집 게시판
+어떤 게시판을 만들지 생각해보다가 **스터디 모집 게시판**이라는 토픽을 정하였다. 평소 [오키](https://okky.kr)에 자주가다보니 여기에서 영감을 얻었다.
+
+### ERD 설계
+
