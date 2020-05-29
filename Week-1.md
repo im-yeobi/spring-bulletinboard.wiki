@@ -21,5 +21,5 @@
 
 ### ERD 설계
 <div align="center">
-<img width="1442" alt="image" src="https://user-images.githubusercontent.com/47711143/83221364-9a1b0700-a1b0-11ea-9a7d-210d1d9ef655.png" width="700px">
+<img width="1000px" alt="image" src="https://user-images.githubusercontent.com/47711143/83221767-a9e71b00-a1b1-11ea-9d5d-c5e27fe5692e.png">
 </div>
