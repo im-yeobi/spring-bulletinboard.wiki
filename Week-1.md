@@ -20,4 +20,6 @@
 어떤 게시판을 만들지 생각해보다가 **스터디 모집 게시판**이라는 토픽을 정하였다. 평소 [오키](https://okky.kr)에 자주가다보니 여기에서 영감을 얻었다.
 
 ### ERD 설계
-
+<div align="center">
+<img width="1442" alt="image" src="https://user-images.githubusercontent.com/47711143/83221364-9a1b0700-a1b0-11ea-9a7d-210d1d9ef655.png" width="700px">
+</div>
