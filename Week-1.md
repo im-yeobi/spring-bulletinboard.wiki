@@ -11,7 +11,7 @@
 ## ERD 설계
 ### ERD 초안
 <div align="center">
-<img src="https://user-images.githubusercontent.com/47711143/83174916-0e748c80-a156-11ea-969d-dbf72bd4259c.jpeg" width="500px" />
+<img src="https://user-images.githubusercontent.com/47711143/83221724-86bc6b80-a1b1-11ea-86a8-a9ee5292daee.jpeg" width="500px" />
 <br />
 <span>< ERD 설계 초안 ></span>
 </div>
