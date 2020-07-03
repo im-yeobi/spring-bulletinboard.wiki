@@ -25,17 +25,70 @@
 <summary>1. JPA 매핑관계 설계</summary>
 <p>
 
-### 1. User - Board
+### 1. 사용자 - 게시글
 
-![user_board](https://user-images.githubusercontent.com/47711143/86445529-83d30e80-bd4d-11ea-9d94-425e3db6e3b6.png)
+<img src="https://user-images.githubusercontent.com/47711143/86445529-83d30e80-bd4d-11ea-9d94-425e3db6e3b6.png" width="500px" />
 
-### 2. User - Reply
+**단방향 매핑** 
 
-![user_reply](https://user-images.githubusercontent.com/47711143/86445532-86356880-bd4d-11ea-89f3-cf27b9053e14.png)
+   - [요구사항](https://github.com/im-yeobi/spring-bulletinboard/blob/master/docs/requirement.md)에 따르면 사용자가 등록한 게시글/댓글 조회 등의 기능이 없다. 따라서 현재 게시판 프로젝트에서는 게시글을 기준으로 단방향 매핑 관계를 설정한다. 게시글 입장에서 어떤 사용자가 등록한 게시글인지 알아야 하기 때문에, `사용자 <==단방향== 게시글` 관계를 형성해서 게시글이 사용자 정보를 지니고 있도록 한다.
 
-### 3. Board - Reply
+**ManyToOne**
 
-![board_reply](https://user-images.githubusercontent.com/47711143/86445533-87669580-bd4d-11ea-8bd9-4d56a83ebe02.png)
+   - 사용자 한 명이 여러개의 게시글을 등록할 수 있다. 게시글 입장에서 보면 N개의 게시글이 사용자 1명에게서 생성되기 때문에 ManyToOne이 된다.
+
+**FetchType.Eager**
+
+   - ManyToOne의 default FetchType은 Eager이다. 게시글 조회 시 한 사용자의 데이터만 추가로 조회하면 되기 때문에 리소스가 낭비되지 않는다고 판단.
+
+**Cascading**
+
+   - 영속성 전이를 사용하지 않는다. 사용자가 삭제된다고 해서 게시글이 함께 삭제되지 않는다. 처음 ERD를 설계할 때 `delete_flag`를 두어서 삭제 시 데이터가 지워지는 것이 아니라 상태값을 변경하도록 했다. (댓글도 동일)
+
+### 2. 사용자 - 댓글
+
+<img src="https://user-images.githubusercontent.com/47711143/86445532-86356880-bd4d-11ea-89f3-cf27b9053e14.png" width="500px" />
+
+**단방향 매핑** 
+
+   - `사용자 - 게시글` 관계와 비슷하다. `사용자가 등록한 댓글 전체보기`와 같은 기능은 프로젝트의 요구사항이 아니다. 따라서 댓글을 기준으로 단방향 매핑 관계를 설정한다. 댓글 입장에서 어떤 사용자가 등록한 댓글인지 알아야 하기 때문에, `사용자 <==단방향== 댓글` 관계를 형성한다.
+
+**ManyToOne**
+
+   - 사용자 한 명이 여러개의 댓글을 등록할 수 있다. 댓글 입장에서 보면 N개의 댓글이 사용자 1명에게서 생성되기 때문에 ManyToOne이 된다.
+
+**FetchType.Eager**
+
+   - ManyToOne의 default FetchType은 Eager이다. 댓글 조회 시 한 사용자의 데이터만 추가로 조회하면 되기 때문에 리소스가 낭비되지 않는다고 판단.
+
+**Cascading**
+
+   - 영속성 전이를 사용하지 않는다. 사용자가 삭제된다고 해서 댓글이 함께 삭제되지 않는다. 삭제 시 게시글과 동일하게 처리되도록 설계했다.
+
+### 3. 게시글 - 댓글
+
+<img src="https://user-images.githubusercontent.com/47711143/86445533-87669580-bd4d-11ea-8bd9-4d56a83ebe02.png" width="500px" />
+
+**양방향 매핑** 
+
+   - 게시글 단건 조회에서 해당 게시글에 등록된 전체 댓글을 보여준다.
+   - 특정 댓글이 어떤 게시글에서 파생되었는지 알아야 하기 때문에, 댓글 역시 게시글 정보를 가지고 있어야 한다.
+
+**OneToMany & ManyToOne**
+
+   - 하나의 게시글에 여러개의 댓글이 파생될 수 있다. => OneToMany
+   - 여러개의 댓글이 하나의 게시글에서 파생됐다. => ManyToOne
+
+**FetchType**
+
+   - 게시글 ==Lazy==> 댓글
+      - 게시글 전체 조회에서는 댓글 정보를 지니고 있을 필요가 없기 때문에 지연로딩을 사용한다. 필요에 매핑 관계를 이용해 따라 댓글 정보를 함께 조회한다.
+   - 게시글 <==Eager== 댓글
+      - 댓글은 본래 게시글 정보를 항상 알고 있어야 한다.
+
+**Cascading**
+
+   - 영속성 전이를 사용하지 않는다. 본 게시글이 삭제되면, 파생된 댓글들의 `delete_flag`를 true로 변경한다.
 
 </p>
 </details>
