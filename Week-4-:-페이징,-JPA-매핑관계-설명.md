@@ -25,7 +25,7 @@
 </details>
 
 <details>
-<summary>2. JPA 매핑 관계</summary>
+<summary>2. JPA 매핑 관계 설명</summary>
 <p>
 
 </p>
