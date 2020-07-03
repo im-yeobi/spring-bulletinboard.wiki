@@ -25,8 +25,10 @@
 </details>
 
 <details>
-<summary>3. 한글 인코딩 오류</summary>
+<summary>3. 한글 인코딩 문제</summary>
 <p>
+
+[Week5에서 정리](https://github.com/im-yeobi/spring-bulletinboard/wiki/Week-5-:-JPA-매핑관계,-한글-인코딩)
 
 </p>
 </details>
