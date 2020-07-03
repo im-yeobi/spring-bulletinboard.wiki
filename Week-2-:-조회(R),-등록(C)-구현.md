@@ -11,6 +11,8 @@
 
 ## 스터디 내용 정리
 
+### 1. 기능 개발
+
 [PR #1](https://github.com/im-yeobi/spring-bulletinboard/pull/1)
 - User 엔티티, 레포지토리 생성
 - User 서비스 구현
