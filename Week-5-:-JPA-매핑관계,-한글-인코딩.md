@@ -76,7 +76,7 @@
 
 **OneToMany & ManyToOne**
 
-   - 하나의 게시글에 여러개의 댓글이 파생될 수 있다. => OneToMany
+   - 하나의 게시글에 여러개의 댓글이 등록될 수 있다. => OneToMany
    - 여러개의 댓글이 하나의 게시글에서 파생됐다. => ManyToOne
 
 **FetchType**
