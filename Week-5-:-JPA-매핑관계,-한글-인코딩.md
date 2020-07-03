@@ -25,7 +25,17 @@
 <summary>1. JPA 매핑관계 설계</summary>
 <p>
 
+### 1. User - Board
 
+![user_board](https://user-images.githubusercontent.com/47711143/86445529-83d30e80-bd4d-11ea-9d94-425e3db6e3b6.png)
+
+### 2. User - Reply
+
+![user_reply](https://user-images.githubusercontent.com/47711143/86445532-86356880-bd4d-11ea-89f3-cf27b9053e14.png)
+
+### 3. Board - Reply
+
+![board_reply](https://user-images.githubusercontent.com/47711143/86445533-87669580-bd4d-11ea-8bd9-4d56a83ebe02.png)
 
 </p>
 </details>
