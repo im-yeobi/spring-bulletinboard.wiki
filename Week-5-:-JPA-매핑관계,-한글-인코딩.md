@@ -27,7 +27,9 @@
 
 ### 1. 사용자 - 게시글
 
+<div align="center">
 <img src="https://user-images.githubusercontent.com/47711143/86445529-83d30e80-bd4d-11ea-9d94-425e3db6e3b6.png" width="500px" />
+</div>
 
 **단방향 매핑** 
 
@@ -47,7 +49,9 @@
 
 ### 2. 사용자 - 댓글
 
+<div align="center">
 <img src="https://user-images.githubusercontent.com/47711143/86445532-86356880-bd4d-11ea-89f3-cf27b9053e14.png" width="500px" />
+</div>
 
 **단방향 매핑** 
 
@@ -67,7 +71,9 @@
 
 ### 3. 게시글 - 댓글
 
+<div align="center">
 <img src="https://user-images.githubusercontent.com/47711143/86445533-87669580-bd4d-11ea-8bd9-4d56a83ebe02.png" width="500px" />
+</div>
 
 **양방향 매핑** 
 
