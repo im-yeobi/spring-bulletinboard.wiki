@@ -57,11 +57,34 @@ DB **테이블** 개념에서는 Foreign Key로 조인을 이용해 양쪽 테�
 ### 3. 즉시로딩/지연로딩
 
 - **즉시로딩(FetchType.Eager)**
-   - 객체를 조회할 때 연관된 객체도 함께 조회한다.
+   - 엔티티 객체를 조회할 때 연관된 객체도 함께 조회한다.
 - **지연로딩(FetchType.Lazy)**
-   - 객체를 조회할 때 연관된 객체를 실제 사용할 때 조회한다.
+   - 엔티티 객체를 조회할 때 연관된 객체를 실제 사용할 때 조회한다.
 
-### 4. Cascading
+### 4. 영속성 전이(Casecade)
+
+특정 엔티티 객체를 영속 상태로 만들 때 연관된 엔티티 객체도 함께 영속 상태로 만들고 싶을 때, 영속성 전이 기능을 사용한다. 영속성 전이를 사용하면 부모 엔티티를 저장할 때 자식 엔티티도 함께 저장할 수 있다.
+
+- **저장(CascadeType.PERSIST)**
+   - 부모를 영속화 할때 연관된 자식도 함께 영속화 한다.
+      ```
+      Parent parent = new Parent();
+      Child child = new Child();
+      child.setParent(parent)
+      
+      // 부모 저장 시, 자식도 함께 저장된다.
+      parentRepository.save(parent)
+      ```
+- **삭제(CascadeType.REMOVE)**
+   - 부모 엔티티를 삭제하면 연관된 자식 엔티티도 함께 삭제된다.
+      ```
+      // 부모 삭제 시, 연관된 자식도 함께 삭제된다.
+      parentRepository.delete(parent)
+      ```
+- **모두 적용(CascadeType.ALL)**
+   - 영속성 전이 속성을 모두 적용한다.
+- **병합(CascadeType.MERGE)**
+   - 병합은 `준영속/비영속 상태 ==> 영속 상태`로 만든다. 영속성 전이에 병합을 사용하면, 부모 영속성 상태 변경 시 자식 영속성 상태도 함께 적용된다.
 
 </p>
 </details>
