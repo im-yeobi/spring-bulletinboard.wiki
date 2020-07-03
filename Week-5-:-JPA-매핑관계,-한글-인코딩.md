@@ -1,5 +1,24 @@
+## Week 5 (20.6.27)
+
+### 오늘의 토픽
+ - i. JPA 매핑관계 설계
+ - ii. 한글 인코딩 오류 분석
+ - iii. 댓글 CRUD 구현
+
+
+### 스터디 내용 정리
+
 <details>
-<summary>1. 한글 인코딩 문제</summary>
+<summary>1. JPA 매핑관계 설계</summary>
+<p>
+
+
+
+</p>
+</details>
+
+<details>
+<summary>2. 한글 인코딩 문제</summary>
 <p>
 
 <img width="100" alt="image" src="https://user-images.githubusercontent.com/47711143/85828619-c764d000-b7c3-11ea-83f5-e68fc6fcc912.png">
