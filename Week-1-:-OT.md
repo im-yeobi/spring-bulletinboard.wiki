@@ -22,7 +22,35 @@
 <summary>2. MVC 구조 이해 및 정리</summary>
 <p>
 
+### 1. Model 1
 
+<img src="https://user-images.githubusercontent.com/47711143/86431555-0ea51080-bd30-11ea-8c2b-91c8a8b1e113.jpg" />
+<br /><br />
+
+- HTTP 요청 처리, 프레젠테이션 영역, 비즈니스 로직이 모두 한 곳에서 처리된다.
+- 초기 개발이 쉬운 점으로 인해 규모가 작고 단순한 작업에 흔히 사용된다.
+- 유지보수에 어려움이 있다.
+
+### 2. Model 2
+ 
+<img src="https://user-images.githubusercontent.com/47711143/86431863-dfdb6a00-bd30-11ea-97f5-8a1455b309ca.jpg" />
+<br /><br />
+
+- 컨트롤러(HTTP 요청 처리, 비즈니스 로직)와 뷰(프레젠테이션 영역)를 구분한다. 
+- 모델 2 디자인은 MVC 패턴의 기반이 된다.
+- 설계가 복잡하고 개발 난이도가 높다.
+
+### 3. MVC
+
+<img src="https://user-images.githubusercontent.com/47711143/86431975-2cbf4080-bd31-11ea-802c-5dbae441b3d6.jpg" />
+<br /><br />
+
+- **모델(Model)**
+    - 컨트롤러의 요청에 따라 데이터베이스에 접근하여 데이터 조회, 생성, 수정 작업을 한다.
+- **컨트롤러(Controller)**
+    - 사용자의 요청을 받아 비즈니스 로직을 수행한다. 모델에게 적절한 데이터의 조회, 생성, 수정을 요청. 뷰에 해당 모델을 전달한다. 모델과 뷰의 중재 역할을 한다.
+- **뷰(View)**
+    - 모델의 데이터를 참조하여 사용자에게 보여줄 화면을 표현한다.
 
 </p>
 </details>
