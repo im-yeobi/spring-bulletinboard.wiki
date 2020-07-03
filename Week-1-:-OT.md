@@ -52,6 +52,19 @@
 - **뷰(View)**
     - 모델의 데이터를 참조하여 사용자에게 보여줄 화면을 표현한다.
 
+### 4. Layer 구분
+
+<img src="https://user-images.githubusercontent.com/47711143/86432093-99d2d600-bd31-11ea-93cc-21daeca7a01b.png" />
+
+- **Presentation Layer**
+    - 사용자와 직접적인 상호작용을 하는 뷰를 담고있는 Layer
+- **Controller**
+    - request, response를 직접 핸들링하는 역할. 클라이언트의 요청을 받아서 Service Layer에게 적절하게 요청을 위임한다. 결과를 response에 담아 반환한다.
+- **Service**
+    - 실질적인 비즈니스 로직을 담고 있는 Layer
+- **Repository**
+    - Database 커넥션을 수행하고 영속성을 관리하는 Layer
+
 </p>
 </details>
 
