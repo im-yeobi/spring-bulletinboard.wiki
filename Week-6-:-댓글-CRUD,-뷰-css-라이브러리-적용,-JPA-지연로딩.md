@@ -28,13 +28,13 @@
 #### 자바 애플리케이션에서 JDBC API를 직접 사용하여 데이터베이스와 통신하는 방식
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/47711143/86455230-48d7d780-bd5b-11ea-82f7-72a1dc325489.png" width="400px" />
+<img src="https://user-images.githubusercontent.com/47711143/86455239-4b3a3180-bd5b-11ea-8599-1323e16b7a18.png" width="400px" />
 </div>
 
 #### 자바 애플리케이션에서 JPA를 사용하여 데이터베이스와 통신하는 방식
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/47711143/86455239-4b3a3180-bd5b-11ea-8599-1323e16b7a18.png" width="400px" />
+<img src="https://user-images.githubusercontent.com/47711143/86455230-48d7d780-bd5b-11ea-82f7-72a1dc325489.png" width="400px" />
 </div>
 
 ### 2. 프록시(대리자)
