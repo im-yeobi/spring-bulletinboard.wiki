@@ -14,21 +14,14 @@
 ## 스터디 내용 정리
 
 <details>
-<summary>1. Model, ModelAndView, ModelMap 비교</summary>
+<summary>1. 전체 조회 Paging 처리</summary>
 <p>
 
 </p>
 </details>
 
 <details>
-<summary>2. 전체 조회 Paging 처리</summary>
-<p>
-
-</p>
-</details>
-
-<details>
-<summary>3. /write, /created, /update 구조 이해</summary>
+<summary>2. /write, /created, /update 구조 이해</summary>
 <p>
 
 </p>
