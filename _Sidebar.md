@@ -1,6 +1,6 @@
 #### [Home](https://github.com/im-yeobi/spring-bulletinboard/wiki)
 #### [Week 1 (20.05.22) : OT](https://github.com/im-yeobi/spring-bulletinboard/wiki/Week-1-:-OT)
-#### [Week 2 (20.05.29) : 조회(R), 등록(C) 구현](https://github.com/im-yeobi/spring-bulletinboard/wiki/Week-2-:-%EC%A1%B0%ED%9A%8C(R),-%EB%93%B1%EB%A1%9D(C)-%EA%B5%AC%ED%98%84)
+#### [Week 2 (20.05.29) : 게시글 조회(R), 등록(C) 구현](https://github.com/im-yeobi/spring-bulletinboard/wiki/Week-2-:-%EC%A1%B0%ED%9A%8C(R),-%EB%93%B1%EB%A1%9D(C)-%EA%B5%AC%ED%98%84)
 #### [Week 3 (20.06.05) : 페이징, Git 커밋, 브랜치](https://github.com/im-yeobi/spring-bulletinboard/wiki/Week-3-:-%ED%8E%98%EC%9D%B4%EC%A7%95,-Git-%EC%BB%A4%EB%B0%8B,-%EB%B8%8C%EB%9E%9C%EC%B9%98)
 #### [Week 4 (20.06.12) : 페이징, JPA 매핑관계](https://github.com/im-yeobi/spring-bulletinboard/wiki/Week-4-:-페이징,-JPA-매핑관계)
 #### [Week 5 (20.06.27) : JPA 매핑관계, 한글 인코딩](https://github.com/im-yeobi/spring-bulletinboard/wiki/Week-5-:-JPA-%EB%A7%A4%ED%95%91%EA%B4%80%EA%B3%84,-%ED%95%9C%EA%B8%80-%EC%9D%B8%EC%BD%94%EB%94%A9)
