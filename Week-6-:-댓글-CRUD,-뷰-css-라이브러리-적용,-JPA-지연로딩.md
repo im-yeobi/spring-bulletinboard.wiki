@@ -22,7 +22,7 @@
 
 ### 공통 작업
 
-```
+```kotlin
 @Configuration
 public class WebConfig implements WebMvcConfigurer {
   ...
