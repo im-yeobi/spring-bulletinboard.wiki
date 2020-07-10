@@ -16,6 +16,76 @@
 <summary>1. 뷰 css 라이브러리 적용</summary>
 <p>
 
+뷰를 꾸미기 위해 css를 적용한다. 직접 css 작업을 하는 것은 공수가 많이 들어가기 때문에, 이번 프로젝트에는 오픈소스 css 라이브러리를 활용한다.
+
+오픈소스 css 라이브러리로 부트스트랩이 전세계에서 가장 많이 쓰이고 유명하다고 한다. 하지만 본인 취향에 따라 선택해서 사용하면 될 것 같다.
+
+### 공통 작업
+
+```
+@Configuration
+public class WebConfig implements WebMvcConfigurer {
+  ...
+  /** static resource configuration */
+  @Override
+  public void addResourceHandlers(ResourceHandlerRegistry registry) {
+    registry.addResourceHandler("/**")
+            .addResourceLocations("classpath:/static/");
+  }
+  ...
+}
+```
+
+`/resources/static` 디렉토리를 정적 리소스의 루트 path로 설정한다. 스프링에서 default path로 `/static, /META-INF, /public, /resource`와 같이 설정되어 있지만, 우리 프로젝트에서 `WebMvcConfigurer`를 상속하여 웹 설정을 변경했기 때문에 직접 지정해줘야 한다.
+
+### 1. Bootstrap
+
+```
+Quickly design and customize responsive mobile-first sites with Bootstrap, 
+the world’s most popular front-end open source toolkit, featuring Sass variables and mixins, 
+responsive grid system, extensive prebuilt components, and powerful JavaScript plugins.
+```
+
+^ 부트스트랩 공식 페이지에 있는 내용. 
+모바일 기반 반응형 웹으로 빠르게 설계 및 커스터마이징 가능. 전세계에서 가장 많이 쓴다. 등등..
+
+#### (1) bootstrap-css.ftl
+
+css 파일을 한번에 import 하기 위해 bootstrap-css.ftl을 생성한다. 파일 위치는 `/resources/templates/static/bootstrap/` 하위로 지정한다.
+
+```ftl
+<!-- bootstrap ui css -->
+<link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="/bootstrap/css/bootstrap-grid.min.css">
+<link rel="stylesheet" href="/bootstrap/css/bootstrap-reboot.min.css">
+```
+
+#### (2) 부트스트랩 css 적용
+
+```ftl
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <title>단건 조회</title>
+
+    <!-- 부트스트랩 css -->
+    <#include "/static/bootstrap-css.ftl" />
+</head>
+<body>
+    <table class="table table-striped table-dark">
+       ...
+    </table>
+</body>
+</html>
+```
+
+`<head>`에 bootstrap-css.ftl.css를 include 하고 html 태그의 class 또는 id 지정을 하면 곧바로 적용된다.
+
+### 2. Semantic-UI
+
+요건 예전에 써본적이 있는 라이브러리라 추가해봤다. 사용하기 편하게 공식 페이지에 잘 정리가 되어있다.
+
 </P>
 </details>
 
