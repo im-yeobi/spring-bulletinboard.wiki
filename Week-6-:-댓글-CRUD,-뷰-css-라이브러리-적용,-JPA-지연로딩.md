@@ -80,11 +80,42 @@ css 파일을 한번에 import 하기 위해 bootstrap-css.ftl을 생성한다. 
 </html>
 ```
 
-`<head>`에 bootstrap-css.ftl.css를 include 하고 html 태그의 class 또는 id 지정을 하면 곧바로 적용된다.
+`<head>`에 bootstrap-css.ftl를 include 하고 html 태그의 class 또는 id 지정을 하면 곧바로 적용된다.
 
 ### 2. Semantic-UI
 
 요건 예전에 써본적이 있는 라이브러리라 추가해봤다. 사용하기 편하게 공식 페이지에 잘 정리가 되어있다.
+
+#### (1) semantic-ui-css.ftl
+
+부트스트랩과 동일하게 css 파일을 한번에 import 하기 위해 semantic-ui-css.ftl을 생성한다. 파일 위치는 `/resources/templates/static/semanticui/` 하위로 지정한다.
+
+```ftl
+<!-- semantic ui css -->
+<link rel="stylesheet" href="/semanticui/css/semantic.min.css">
+```
+
+#### (2) semantic-ui css 적용
+
+```ftl
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <title>단건 조회</title>
+
+    <!-- semantic ui css -->
+    <#include "./static/semantic-ui-css.ftl" />
+</head>
+<body>
+    <table class="ui red table">
+       ...
+    </table>
+</body>
+</html>
+```
+
+`<head>`에 semantic-ui-css.ftl를 include 하고 html 태그의 class 또는 id 지정을 하면 곧바로 적용된다.
 
 </P>
 </details>
