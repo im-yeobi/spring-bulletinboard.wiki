@@ -29,6 +29,8 @@
 
 ### 2. JPA 사용
 
+[참고 링크](https://www.baeldung.com/spring-data-jpa-pagination-sorting)
+
 </p>
 </details>
 
