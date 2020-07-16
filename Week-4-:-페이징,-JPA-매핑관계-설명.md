@@ -21,6 +21,10 @@
 <summary>1. 페이징</summary>
 <p>
 
+<div align="center">
+<img src="https://user-images.githubusercontent.com/47711143/87675284-2362b900-c7b2-11ea-89ea-46850fa79cd0.png" width="500px" />
+</div>
+
 </p>
 </details>
 
