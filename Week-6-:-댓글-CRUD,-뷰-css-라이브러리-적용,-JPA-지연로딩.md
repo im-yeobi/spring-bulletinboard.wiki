@@ -162,8 +162,6 @@ DB 세션이 닫히기 전(영속성 컨텍스트가 살아있는 시점)에 프
 Hibernate.initialize(board.getReplies());
 ```
 
-영속성 컨텍스트, 영속성/비영속성/준영속성이 대체 뭘까?
-
 ### 4. 영속성 컨텍스트, 영속성/비영속성/준영속성
 
 <div align="center">
