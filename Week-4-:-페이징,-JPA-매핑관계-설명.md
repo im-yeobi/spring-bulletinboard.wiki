@@ -31,6 +31,21 @@
 
 [참고 링크](https://www.baeldung.com/spring-data-jpa-pagination-sorting)
 
+JPA 에서는 페이징을 처리할 수 있는 인터페이스를 제공하고 있다. PagingAndSortingRepository를 상속하거나 JpaRepository를 상속하여 Repository를 정의하면 된다. JpaRepository는 PagingAndSortingRepository를 상속하고 있다.
+
+```
+// PagingAndSortingRepository 상속
+interface BoardRepository extends PagingAndSortingRepository<Board, Long> {
+   ...
+}
+
+// JpaRepository 상속
+interface BoardRepository extends JpaRepository<Board, Long> {
+   ...
+}
+```
+
+
 </p>
 </details>
 
