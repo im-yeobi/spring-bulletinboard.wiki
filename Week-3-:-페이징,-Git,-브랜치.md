@@ -49,7 +49,7 @@ Git 원격 서버에 프로젝트를 저장하기 위한 공간
 다른 원격 저장소의 프로젝트를 내 원격 저장소로 복제하는 것
 
 <div align="center">
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/47711143/87742616-1382bd80-c822-11ea-9566-30a6415b4ad8.png">
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/47711143/87742616-1382bd80-c822-11ea-9566-30a6415b4ad8.png">
 </div>
 
 #### Clone
@@ -57,7 +57,7 @@ Git 원격 서버에 프로젝트를 저장하기 위한 공간
 원격 저장소의 프로젝트를 내 로컬 저장소로 복제하는 것
 
 <div align="center">
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/47711143/87742723-49c03d00-c822-11ea-8f20-460a643d3168.png">
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/47711143/87742723-49c03d00-c822-11ea-8f20-460a643d3168.png">
 </div>
 
 #### Commit
