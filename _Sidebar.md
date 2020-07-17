@@ -1,7 +1,7 @@
 #### [Home](https://github.com/im-yeobi/spring-bulletinboard/wiki)
 #### [Week 1 (20.05.22) : OT](https://github.com/im-yeobi/spring-bulletinboard/wiki/Week-1-:-OT)
 #### [Week 2 (20.05.29) : 게시글 조회(R), 등록(C) 구현](https://github.com/im-yeobi/spring-bulletinboard/wiki/Week-2-:-게시글-조회(R),-등록(C)-구현)
-#### [Week 3 (20.06.05) : 페이징, Git 커밋, 브랜치](https://github.com/im-yeobi/spring-bulletinboard/wiki/Week-3-:-페이징,-Git-커밋,-브랜치)
+#### [Week 3 (20.06.05) : 페이징, Git, 브랜치](https://github.com/im-yeobi/spring-bulletinboard/wiki/Week-3-:-페이징,-Git-커밋,-브랜치)
 #### [Week 4 (20.06.12) : 페이징, JPA 매핑관계 설명](https://github.com/im-yeobi/spring-bulletinboard/wiki/Week-4-:-페이징,-JPA-매핑관계-설명)
 #### [Week 5 (20.06.27) : JPA 매핑관계 설계, 한글 인코딩](https://github.com/im-yeobi/spring-bulletinboard/wiki/Week-5-:-JPA-매핑관계-설계,-한글-인코딩)
 #### [Week 6 (20.07.03) : 댓글 CRUD, 뷰 css 라이브러리 적용, JPA 지연로딩](https://github.com/im-yeobi/spring-bulletinboard/wiki/Week-6-:-댓글-CRUD,-뷰-css-라이브러리-적용,-JPA-지연로딩)
