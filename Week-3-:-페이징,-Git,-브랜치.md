@@ -91,5 +91,10 @@ Git 원격 서버에 프로젝트를 저장하기 위한 공간
 <summary>2. /write, /created, /update 구조 이해</summary>
 <p>
 
+<div align="center">
+<img src="https://user-images.githubusercontent.com/47711143/87743758-a0c71180-c824-11ea-9f23-0c69fef25950.png" width="800" />
+</div>
+
+
 </p>
 </details>
