@@ -31,7 +31,7 @@
 
 [참고 링크](https://www.baeldung.com/spring-data-jpa-pagination-sorting)
 
-JPA 에서는 페이징을 처리할 수 있는 인터페이스를 제공하고 있다. PagingAndSortingRepository를 상속하거나 JpaRepository를 상속하여 Repository를 정의하면 된다. JpaRepository는 PagingAndSortingRepository를 상속하고 있다.
+JPA 에서는 페이징을 처리할 수 있는 인터페이스를 제공하고 있다. `PagingAndSortingRepository`를 상속하거나 `JpaRepository`를 상속하여 Repository를 정의하면 된다. JpaRepository는 PagingAndSortingRepository를 상속하고 있다.
 
 ```
 // PagingAndSortingRepository 상속
@@ -44,6 +44,16 @@ interface BoardRepository extends JpaRepository<Board, Long> {
    ...
 }
 ```
+
+JPA에 구현된 페이징을 사용하는 것은 간단하다. `Pageable` 인터페이스를 구현한 `PageRequest` 객체를 repository 함수를 호출할 때 파라미터로 넘겨주기만 하면 된다.
+
+```
+// Pageable 타입 객체 생성
+// 현재 페이지 번호 : 0
+// 페이지 당 데이터 수 : 5
+Pageable pageable = PageRequest.of(0, 5);
+```
+
 
 
 </p>
