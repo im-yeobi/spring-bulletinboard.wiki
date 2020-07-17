@@ -148,7 +148,19 @@ JPA는 이 문제를 해결하기 위해 **프록시**라는 기술을 사용한
 
 ### 3. LazyInitializationException
 
+[참고 링크](https://joont92.github.io/jpa/웹-어플리케이션과-영속성-관리/)
+
 초기화는 영속성 컨텍스트의 도움을 받아야 한다. 영속성 컨텍스트의 상태가 **준영속성** 혹은 **비영속성** 상태라면 데이터베이스에서 데이터를 조회할 수 없기 때문에 LazyInitializationException이 발생한다. 정상적으로 데이터를 조회하기 위해서는 `영속성 컨텍스트를 영속성 상태로 변경해야 한다.`
+
+#### 해결 방법 1. Hibernate.initialize()
+
+[참고 링크](https://howtodoinjava.com/hibernate/use-hibernate-initialize-to-initialize-proxycollection/)
+
+DB 세션이 닫히기 전(영속성 컨텍스트가 살아있는 시점)에 프록시를 강제 초기화하는 방법이다. 강제로 초기화 했기 때문에 준영속성 상태에서도 초기화가 가능하다.
+
+```java
+Hibernate.initialize(board.getReplies());
+```
 
 영속성 컨텍스트, 영속성/비영속성/준영속성이 대체 뭘까?
 
@@ -169,17 +181,7 @@ JPA는 이 문제를 해결하기 위해 **프록시**라는 기술을 사용한
    - 준영속성(detached) : 영속성 컨텍스트에 저장되었다가 분리된 상태
    - 삭제(removed) : 영속성 컨텍스트에서 삭제된 상태
 
-### 5. Hibernate.initialize()
-
-[참고 링크](https://howtodoinjava.com/hibernate/use-hibernate-initialize-to-initialize-proxycollection/)
-
-DB 세션이 닫히기 전(영속성 컨텍스트가 살아있는 시점)에 프록시를 강제 초기화하는 방법이다. 강제로 초기화 했기 때문에 준영속성 상태에서도 초기화가 가능하다.
-
-```java
-Hibernate.initialize(board.getReplies());
-```
-
-### 6. 정리
+### 5. 정리
 
 - 즉시로딩(FetchType.Eager)을 사용하면 부모 엔티티 객체를 조회할 때 자식 엔티티 객체도 함께 조회된다.
 - 지연로딩(FetchType.Lazy)을 사용하면 부모 엔티티 객체를 조회할 때 자식 엔티티 객체는 프록시를 담고 있다. 자식 엔티티 객체가 사용될 때, 데이터베이스에서 데이터를 조회한다.
