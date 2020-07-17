@@ -14,7 +14,7 @@
 ## 스터디 내용 정리
 
 <details>
-<summary>1. 전체 조회 Paging 처리</summary>
+<summary>1. Git</summary>
 <p>
 
 </p>
