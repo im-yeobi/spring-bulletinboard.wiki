@@ -40,7 +40,49 @@
 
 Git 원격 서버에 프로젝트를 저장하기 위한 공간
 
+<div align="center">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/47711143/87742477-c9014100-c821-11ea-8c39-5dfb7afbeb5f.png">
+</div>
 
+#### Fork
+
+다른 원격 저장소의 프로젝트를 내 원격 저장소로 복제하는 것
+
+<div align="center">
+<img width="100" alt="image" src="https://user-images.githubusercontent.com/47711143/87742616-1382bd80-c822-11ea-9566-30a6415b4ad8.png">
+</div>
+
+#### Clone
+
+원격 저장소의 프로젝트를 내 로컬 저장소로 복제하는 것
+
+<div align="center">
+<img width="100" alt="image" src="https://user-images.githubusercontent.com/47711143/87742723-49c03d00-c822-11ea-8f20-460a643d3168.png">
+</div>
+
+#### Commit
+
+로컬 저장소에서 추가/변경 사항 기록
+
+<div align="center">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/47711143/87742824-82f8ad00-c822-11ea-8401-15b630d0afc0.png">
+</div>
+
+#### Push
+
+로컬 저장소에서 변경한 내용(커밋)을 원격 저장소로 올리는 것
+
+<div align="center">
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/47711143/87742924-b50a0f00-c822-11ea-8174-74fc6c002a1b.png">
+</div>
+
+#### Pull
+
+원격 저장소로부터 변경사항 로컬 저장소로 내려받기(코드 동기화)
+
+<div>
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/47711143/87742964-d539ce00-c822-11ea-979f-04c34f99a442.png">
+</div>
 
 </p>
 </details>
