@@ -172,6 +172,7 @@ JPA는 이 문제를 해결하기 위해 **프록시**라는 기술을 사용한
 ### 5. Hibernate.initialize()
 
 [참고 링크](https://howtodoinjava.com/hibernate/use-hibernate-initialize-to-initialize-proxycollection/)
+
 DB 세션이 닫히기 전(영속성 컨텍스트가 살아있는 시점)에 프록시를 강제 초기화하는 방법이다. 강제로 초기화 했기 때문에 준영속성 상태에서도 초기화가 가능하다.
 
 ```java
