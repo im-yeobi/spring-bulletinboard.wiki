@@ -72,9 +72,9 @@ public Page<Board> getBoardAll() {
 
 ```
 // 오름차순 정렬
-Pageable sortedPageable = PageRequest.of(0, 5, Sort.by("created_at"));
+Pageable sortedPageable = PageRequest.of(0, 5, Sort.by("createdAt"));
 // 내림차순 정렬
-Pageable sortedPageable = PageRequest.of(0, 5, Sort.by("created_at").descending());
+Pageable sortedPageable = PageRequest.of(0, 5, Sort.by("createdAt").descending());
 ```
 
 </p>
