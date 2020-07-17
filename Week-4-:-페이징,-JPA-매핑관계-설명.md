@@ -47,14 +47,35 @@ interface BoardRepository extends JpaRepository<Board, Long> {
 
 JPA에 구현된 페이징을 사용하는 것은 간단하다. `Pageable` 인터페이스를 구현한 `PageRequest` 객체를 repository 함수를 호출할 때 파라미터로 넘겨주기만 하면 된다.
 
+#### Pageable 타입 객체 생성
+
 ```
-// Pageable 타입 객체 생성
 // 현재 페이지 번호 : 0
 // 페이지 당 데이터 수 : 5
 Pageable pageable = PageRequest.of(0, 5);
 ```
 
+#### repository로 페이징된 데이터 요청
 
+```
+public Page<Board> getBoardAll() {
+   Pageable pageable = PageRequest.of(0, 5);
+   Page boards = boardRepository.findAll(pageable);
+}
+```
+
+^와 같이 Pageable 타입 객체를 파라미터로 넘겨서 페이징된 데이터를 요청할 수 있다. `.findAll()`의 리턴 타입은 Page<T>, List<T>.. 등을 사용할 수 있다. Page 타입을 사용하면 전체 데이터 수, 현재 페이지 등 페이징 관련 추가 정보를 알 수 있다. Page 리턴 타입을 사용하면 오버헤드가 발생하기 때문에 불필요한 경우 List나 다른 컬렉션으로 대체 가능하다.
+
+#### 정렬
+
+기본 정렬은 오름차순 정렬이지만, 의도에 따라 변경할 수 있다.
+
+```
+// 오름차순 정렬
+Pageable sortedPageable = PageRequest.of(0, 5, Sort.by("created_at"));
+// 내림차순 정렬
+Pageable sortedPageable = PageRequest.of(0, 5, Sort.by("created_at").descending());
+```
 
 </p>
 </details>
